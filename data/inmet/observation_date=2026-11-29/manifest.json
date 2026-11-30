@@ -1,0 +1,31 @@
+{
+  "bytes": 702742,
+  "collected_at_utc": "2026-11-30T22:35:26.768283+00:00",
+  "file": "data/inmet/observation_date=2026-11-29/inmet_synop.jsonl.gz",
+  "items_url": "https://wis2bra.inmet.gov.br/oapi/collections/urn:wmo:md:br-inmet:synop/items",
+  "observation_date_utc": "2026-11-29",
+  "records": 53533,
+  "removed_partitions": [],
+  "retention_cutoff": "2026-09-01",
+  "retention_days": 90,
+  "sha256": "50e1b174d6534acd18b18b50dc76410ada375c7c14f7e45aa8205bacbac87cdf",
+  "source": "INMET WIS2 OGC API Features - SYNOP Brasil",
+  "stations": 541,
+  "status": "success",
+  "variable_counts": {
+    "air_temperature": 9909,
+    "maximum_wind_gust_speed": 8398,
+    "pressure_reduced_to_mean_sea_level": 8585,
+    "relative_humidity": 9156,
+    "total_precipitation_or_total_water_equivalent": 8643,
+    "wind_speed": 8842
+  },
+  "variables": [
+    "air_temperature",
+    "relative_humidity",
+    "total_precipitation_or_total_water_equivalent",
+    "wind_speed",
+    "maximum_wind_gust_speed",
+    "pressure_reduced_to_mean_sea_level"
+  ]
+}
